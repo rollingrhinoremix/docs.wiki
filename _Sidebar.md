@@ -1,4 +1,4 @@
-### Visit our website:
+# Visit our website:
 https://rollingrhino.org
-### Join our community:
+# Join our community:
 https://rollingrhino.org/contact
