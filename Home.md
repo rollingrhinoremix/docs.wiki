@@ -1,1 +1,27 @@
+# Rolling Rhino Remix - Wiki
 Welcome to the official Wiki for Rolling Rhino Remix. The Rolling Rhino Wiki covers the official documentation on how to use Rolling Rhino Remix, as well as use the tools created and included by the Rolling Rhino Remix project. The Wiki also provides documentation for development and development resources.
+
+## The distribution
+The official documentation for the Rolling Rhino Remix distribution, including how to install and utilize the distribution correctly.
+
+**Installation & getting started:**
+* Quick Start Guide (Steps to do post-install):
+  * [Standard installation (Ubuntu Desktop)]()
+  * [Minimal installation]() 
+* [Installation guide]()
+
+**Tools used in Rolling Rhino Remix:**
+The official documentation for the tools included in Rolling Rhino Remix. Most of the tools provided were created by the Rolling Rhino Remix team specifically for the distribution.
+* [rhino-init]()
+* [rhino-update]()
+* [rhino-config]()
+* [rhino-deinst]()
+* [Pacstall]()
+
+## Development
+The official documentation and portal for the development of Rolling Rhino Remix. It is recommended if you are contributing to Rolling Rhino Remix to join our Discord Server or Matrix Space: https://rollingrhino.org/contact
+* [How we generate our disk images](https://github.com/rollingrhinoremix/RRR-builder) - (Links to a repository within the organization)
+* [Contribution guidelines]()
+
+**Roadmaps for development**
+* [2022.05.28 Roadmap]()
