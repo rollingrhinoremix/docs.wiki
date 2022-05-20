@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Welcome to the official Wiki for Rolling Rhino Remix. The Rolling Rhino Wiki covers the official documentation on how to use Rolling Rhino Remix, as well as use the tools created and included by the Rolling Rhino Remix project. The Wiki also provides documentation for development and development resources.
