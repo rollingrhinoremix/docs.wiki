@@ -6,7 +6,7 @@ The official documentation for the Rolling Rhino Remix distribution, including h
 
 **Installation & getting started:**
 * Quick Start Guide (Steps to do post-install):
-  * [Standard installation (Ubuntu Desktop)]()
+  * [Standard installation (Ubuntu Desktop)](https://github.com/rollingrhinoremix/docs/wiki/Quick-Start-Guide---Standard-Installation)
   * [Minimal installation]() 
 * [Installation guide]()
 
