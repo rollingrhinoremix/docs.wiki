@@ -23,5 +23,5 @@ The official documentation and portal for the development of Rolling Rhino Remix
 * [How we generate our disk images](https://github.com/rollingrhinoremix/RRR-builder) - (Links to a repository within the organization)
 * [Contribution guidelines]()
 
-**Roadmaps for development**
+**Roadmaps for development:**
 * [2022.05.28 Roadmap]()
