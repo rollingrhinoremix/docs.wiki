@@ -15,7 +15,7 @@ The official documentation for the tools included in Rolling Rhino Remix. Most o
 * [rhino-init]()
 * [rhino-update]()
 * [rhino-config](https://github.com/rollingrhinoremix/docs/wiki/rhino-config)
-* [rhino-deinst]()
+* [rhino-deinst](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst)
 * [Pacstall]()
 
 ## Development
