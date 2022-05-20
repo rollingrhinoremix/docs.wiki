@@ -1,4 +1,4 @@
-# rhino-deinst (Desktop Installer)
+# Rolling Rhino Remix - rhino-deinst Documentation
 `rhino-deinst` is a tool that allows you to install desktop environments and the corresponding display managers easily. This tool includes GNOME, KDE, XFCE, Unity, UKUI, and various other DEs and window managers if you don't want a full desktop.
 
 ## Usage
