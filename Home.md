@@ -14,7 +14,7 @@ The official documentation for the Rolling Rhino Remix distribution, including h
 The official documentation for the tools included in Rolling Rhino Remix. Most of the tools provided were created by the Rolling Rhino Remix team specifically for the distribution.
 * [rhino-init]()
 * [rhino-update]()
-* [rhino-config]()
+* [rhino-config](https://github.com/rollingrhinoremix/docs/wiki/rhino-config)
 * [rhino-deinst]()
 * [Pacstall]()
 
