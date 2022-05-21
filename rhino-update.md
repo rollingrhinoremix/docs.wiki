@@ -6,8 +6,6 @@
             </div>
         </div>
 
-<h1>Rolling Rhino Remix - rhino-init Documentation</h1>
-
 <div class="information">
             <div class="content">
                 <h1>Rolling Rhino Remix - rhino-init Documentation</h1>
