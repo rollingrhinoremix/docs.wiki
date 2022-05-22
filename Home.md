@@ -7,8 +7,8 @@ The official documentation for the Rolling Rhino Remix distribution, including h
 **Installation & getting started:**
 * Quick Start Guide (Steps to do post-install):
   * [Standard installation (Ubuntu Desktop)](https://github.com/rollingrhinoremix/docs/wiki/Quick-Start-Guide---Standard-Installation)
-  * [Minimal installation]() 
-* [Installation guide]()
+  * [Minimal installation](https://github.com/rollingrhinoremix/docs/wiki/Quick-Start-Guide---Minimal-Installation) 
+* [Installation guide](https://github.com/rollingrhinoremix/docs/wiki/installation-guide)
 
 **Tools used in Rolling Rhino Remix:**
 The official documentation for the tools included in Rolling Rhino Remix. Most of the tools provided were created by the Rolling Rhino Remix team specifically for the distribution.
@@ -22,4 +22,3 @@ The official documentation for the tools included in Rolling Rhino Remix. Most o
 The official documentation and portal for the development of Rolling Rhino Remix. It is recommended if you are contributing to Rolling Rhino Remix to join our Discord Server or Matrix Space: https://rollingrhino.org/contact
 * [How we generate our disk images](https://github.com/rollingrhinoremix/RRR-builder) - (Links to a repository within the organization)
 * [Contribution guidelines]()
-* [Development Cycle]()
