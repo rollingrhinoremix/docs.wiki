@@ -10,9 +10,10 @@ The first step you will have to take once you have booted into your desktop is t
 
 `rhino-init`
 
-This will initialize Rolling Rhino Remix. It will replace `/etc/apt/sources.list` with the Ubuntu devel repositories (as opposed to the next Ubuntu release). Once it has completed this, it will automatically begin to update your system with the latest from the devel repositories. Once your system has updated please reboot to begin the next step. You will not be required to run rhino-init again once you have completed this step.
+This will initialize the configuration in `$HOME/.rhino/` to make it ready and also update the system.
+(previously you had to do this to switch to devel repo's.)
 
-Once your system has been rebooted you will need to open a second terminal and run:
+After that you can run to do a full upgrade if you want.
 
 `rhino-update`
 
