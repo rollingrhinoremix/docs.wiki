@@ -2,7 +2,8 @@
 
 Welcome to the Quick Start Guide for Rolling Rhino Remix! Thank you for installing our Linux distribution. This distribution is the collective work of a few contributors.
 
-* This guide assumes that you have already installed Rolling Rhino Remix, if you have not then please follow our [Installation guide](https://github.com/rollingrhinoremix/docs/wiki/Installation-guide). This guide also assumes you have selected the Standard Install in the Ubiquity installer. If you have selected the minimal install, then you will be required to read the minimal installation guide.
+* This guide assumes that you have already installed Rolling Rhino Remix, if you have not then please follow our [Installation guide](https://github.com/rollingrhinoremix/docs/wiki/Installation-guide). 
+* This guide also assumes you have selected the Standard Install in the Ubiquity installer. If you have selected the minimal install, then you will be required to read the minimal installation guide.
 
 So firstly, congratulations on installing Rolling Rhino Remix! Each .iso image is created utilizing an Ubuntu Daily Build, so you may already notice a few features that have not yet released in Ubuntu.
 
