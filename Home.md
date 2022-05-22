@@ -12,11 +12,11 @@ The official documentation for the Rolling Rhino Remix distribution, including h
 
 **Tools used in Rolling Rhino Remix:**
 The official documentation for the tools included in Rolling Rhino Remix. Most of the tools provided were created by the Rolling Rhino Remix team specifically for the distribution.
-* [rhino-init]()
+* [rhino-init](https://github.com/rollingrhinoremix/docs/wiki/rhino-init)
 * [rhino-update](https://github.com/rollingrhinoremix/docs/wiki/rhino-update)
 * [rhino-config](https://github.com/rollingrhinoremix/docs/wiki/rhino-config)
 * [rhino-deinst](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst)
-* [Pacstall]()
+* [Pacstall](https://github.com/rollingrhinoremix/docs/wiki/pacstall)
 
 ## Development
 The official documentation and portal for the development of Rolling Rhino Remix. It is recommended if you are contributing to Rolling Rhino Remix to join our Discord Server or Matrix Space: https://rollingrhino.org/contact
