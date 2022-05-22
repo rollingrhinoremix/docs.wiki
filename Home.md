@@ -22,6 +22,4 @@ The official documentation for the tools included in Rolling Rhino Remix. Most o
 The official documentation and portal for the development of Rolling Rhino Remix. It is recommended if you are contributing to Rolling Rhino Remix to join our Discord Server or Matrix Space: https://rollingrhino.org/contact
 * [How we generate our disk images](https://github.com/rollingrhinoremix/RRR-builder) - (Links to a repository within the organization)
 * [Contribution guidelines]()
-
-**Roadmaps for development:**
-* [2022.05.28 Roadmap](https://github.com/rollingrhinoremix/docs/wiki/2022.05.28-Development-Roadmap)
+* [Development Cycle]()
