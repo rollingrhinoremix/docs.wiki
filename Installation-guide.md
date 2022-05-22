@@ -39,5 +39,5 @@ Finally, you will be required to create your user and set a host name. In this s
 
 Once you have successfully installed Rolling Rhino Remix it is recommended to read our Quick Start guide, please use the guide that applies to your installation type:
 
-* [Quick Start Guide - Standard Installation]()
+* [Quick Start Guide - Standard Installation](https://github.com/rollingrhinoremix/docs/wiki/Quick-Start-Guide---Standard-Installation)
 * [Quick Start Guide - Minimal Installation]()
