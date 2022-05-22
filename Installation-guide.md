@@ -4,7 +4,7 @@ Here is the official installation guide for Rolling Rhino Remix. This guide assu
 
 ## GRUB Bootloader:
 
-When you boot from your Live USB you will be greeted with the GRUB Bootloader, which is the most commonly used bootloader for Linux systems. You will want to select "Try or Install Ubuntu" - Which should be selected by default, and press enter. 
+When you boot from your Live USB you will be greeted with the GRUB Bootloader, which is the most commonly used bootloader for Linux systems. You will want to select "Try or Install Rolling Rhino" - Which should be selected by default, and press enter. 
 
 ## Installer:
 
