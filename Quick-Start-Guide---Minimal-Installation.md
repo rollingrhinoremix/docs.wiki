@@ -9,9 +9,10 @@ So firstly, congratulations on installing Rolling Rhino Remix! Each .iso image i
 
 ## Connect to the internet:
 
+[**NOT** complete]
 If you are using ethernet then this will not apply to you, as ethernet is automatically detected and enabled by NetworkManager. If you require Wireless internet (WiFi), then these steps apply to you:
-
-[ADD STEPS TO CONNECT TO WIFI VIA NETWORK MANAGER HERE]
+first execute `nmtui` then go to "Edit a connection" with the arrow keys, next, `<Add>`, then select `Wi-Fi`. If you have Ethernet then
+use `Ethernet`
 
 ## Initialize the system:
 
