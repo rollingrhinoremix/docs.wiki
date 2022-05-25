@@ -14,6 +14,8 @@ If you are using ethernet then this will not apply to you, as ethernet is automa
 first execute `nmtui` then go to "Edit a connection" with the arrow keys, next, `<Add>`, then select `Wi-Fi`. If you have Ethernet then
 use `Ethernet`
 
+To have NetworkManager automatically start on boot, please run `systemctl enable NetworkManager.service`
+
 ## Initialize the system:
 
 The first step, once you have connected to the internet, you will have to take once you have booted into your desktop is to open a terminal. Rolling Rhino Remix currently does not have any graphical means for updating and initializing the system. Once you have opened a terminal you will need to run the following command:
