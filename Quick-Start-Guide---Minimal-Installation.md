@@ -23,16 +23,16 @@ The first step, once you have connected to the internet, you will have to take o
 `rhino-init`
 
 This will initialize the configuration in `$HOME/.rhino/` to make it ready and also update the system.
-(previously you had to do this to switch to devel repo's.)
+(previously you had to do this to switch to `devel` repositories.)
 
 After that you can run to do a full upgrade if you want.
 
 `rhino-update`
 
-This command will be the command that you will use to update your system. It will update your system via apt as well as provide the latest tools that we develop and the latest Linux kernel direct from the Ubuntu mainline repository. This tool was developed so that we are able to easily provide updates to the Rolling Rhino Remix desktop, as well as provide the latest Linux kernel binaries. Once this has completed please reboot to begin utilizing your system.
+This command will be the command that you will use to update your system. It will update your system via apt as well as provide the latest tools that we develop and the latest Linux kernel direct from the Ubuntu mainline repository. This tool was developed so that we are able to easily provide updates to the Rolling Rhino Remix desktop, as well as provide the latest Linux kernel binaries. Once this has completed please reboot (optional, highly recommended) to begin utilizing your system.
 
-Once you have done this you are able to utilize your system! It is recommended that you run rhino-update at least once per week so that you will not miss any crucial updates. Rolling Rhino Remix is able to be used just like any other Ubuntu system, the only difference is that you will need to use rhino-update to update. The installation and removal of applications does not change and is not supported by rhino, you will need to use APT or Snaps instead.
+Once you have done this you are able to utilize your system! It is recommended that you run rhino-update at least once per week so that you will not miss any crucial updates. Rolling Rhino Remix is able to be used just like any other Ubuntu system, the only difference is that you will need to use rhino-update to update all the packages and rhino-* utils (rhino-deinst, rhino-config, etc). The installation and removal of applications does not change and is not supported by rhino, you will need to use APT or Snaps instead.
 
-If you wish to configure your updates using our `rhino-config` command, please refer to our rhino-config Wiki page.
+If you wish to configure your updates using our `rhino-config` command, please refer to our [rhino-config Wiki page](https://github.com/rollingrhinoremix/docs/wiki/rhino-config).
 
 * If you wish to install a Desktop Environment or a Window Manger, please read the [rhino-deinst documentation](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst).
