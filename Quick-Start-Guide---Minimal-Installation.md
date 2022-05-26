@@ -14,7 +14,7 @@ If you are using ethernet then this will not apply to you, as ethernet is automa
 first execute `nmtui` then go to "Edit a connection" with the arrow keys, next, `<Add>`, then select `Wi-Fi`. If you have Ethernet then
 use `Ethernet`
 
-To have NetworkManager automatically start on boot, please run `systemctl enable NetworkManager.service`
+To have NetworkManager automatically start on boot, please run `sudo systemctl enable NetworkManager.service`
 
 ## Initialize the system:
 
