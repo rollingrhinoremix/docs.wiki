@@ -10,6 +10,6 @@ Pacstall Commands:
 * `pacstall -R [Package Name]` - This will remove an installed package from your system.
 * `pacstall -S [Package Name]` - This will search to see if a package exists with that name.
 * `pacstall -V` - This will tell you which version of the package you have installed.
-* `pacstall -H` - This will provide you with other help commands for Pacstall.
+* `pacstall -h` - This will provide you with other help commands for Pacstall.
 
 To upgrade your Pacstall packages, please use `rhino-update`, this will update Pacstall as well as all of the applications you have installed from it.
