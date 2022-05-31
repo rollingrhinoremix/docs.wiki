@@ -34,7 +34,7 @@ These are the options that rhino-config lets you toggle.
 
 The flags for enabling/disabling the mainline kernel are `-m` or `--mainline`
 
-The latest Linux kernel is installed from the Ubuntu Mainline repositories. The important thing to note is that this kernel does not apply any of the patches received from Ubuntu, and so can potentially be more insecure as a result of this. Furthermore the Ubuntu mainline kernel suffers from frequent driver issues.
+The latest Linux kernel is installed from the Ubuntu Mainline repositories. The important thing to note is that this kernel does not apply any of the patches received from Ubuntu, and so can potentially be more insecure as a result of this. Furthermore the Ubuntu mainline kernel suffers from frequent driver issues. The latest Linux kernel are not shim signed and do not support secure boot as a result, [you can read more here](https://github.com/rollingrhinoremix/docs/wiki/Boot-error---mainline-kernel).
 
 • Purging Snapd
 
