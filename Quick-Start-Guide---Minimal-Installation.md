@@ -9,11 +9,12 @@ So firstly, congratulations on installing Rolling Rhino Remix! Each .iso image i
 
 ## Connect to the internet:
 
-[**NOT** complete]
-If you are using ethernet then this will not apply to you, as ethernet is automatically detected and enabled by NetworkManager. If you require Wireless internet (WiFi), then these steps apply to you:
-first execute `nmtui` then go to "Edit a connection" with the arrow keys, next, `<Add>`, then select `Wi-Fi`. If you have Ethernet then
-use `Ethernet`
-
+Most of this was taken from [Ubuntu Docs - Configure WiFi Connections](https://ubuntu.com/core/docs/networkmanager/configure-wifi-connections)
+If you are using ethernet then this will not apply to you, as ethernet is automatically detected and enabled by the installer. If you require wireless internet (WiFi), then these steps apply to you:
+First turn on the wifi with `nmcli r wifi on` what wifi drivers are available run `nmcli d`
+note that `lo` is not a wifi driver, if there is something like `wlp5s0` then that's what your looking for. If there is a `enp4s0` or `wlan0`
+then that is most likely your Ethernet. After use `nmcli d wifi list` to list the available connections.
+To connect to a wifi connection use `nmcli d wifi connect (SSID) password (connection password)`.
 To have NetworkManager automatically start on boot, please run `sudo systemctl enable NetworkManager.service`
 
 ## Initialize the system:
