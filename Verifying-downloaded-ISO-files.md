@@ -2,11 +2,11 @@ This guide assumes the ISO and the other files are in same directory and that yo
 
 ## Verifying: gpg
 
-* `gpg` is required for to check. This can be installed with `sudo apt install gpg` on RRR or any Debian based.
+* `gpg` is required to check. This can be installed with `sudo apt install gpg` on RRR or any Debian based distrobutions.
 
-Download key with `wget -q "https://rollingrhino.org/rolling-rhino-team.gpg"`,
+Download the Rolling Rhino Remix team key with `wget -q "https://rollingrhino.org/rolling-rhino-team.gpg"`,
 then import/add it to gpg with `gpg --import ./rolling-rhino-team.gpg`.
-after use `gpg --verify ./*.sig` where replace `DATE` with release date like for example:
+after use `gpg --verify ./*.sig` for example:
 
 
 `pumpkin-king@pumpkinking-desktop:~/Downloads$ gpg --verify ./*.sig` \
@@ -14,7 +14,7 @@ after use `gpg --verify ./*.sig` where replace `DATE` with release date like for
 `gpg: Signature made Thu 02 Jun 2022 05:34:27 PM PDT` \
 `gpg:                using RSA key A2C555536C8418110643D071945D30DAB6C43922` \
 `gpg: Good signature from "Rolling Rhino Remix team <ubunturollingremix@gmail.com>" [ultimate]` \
-If it does not say "Good signature" then that means this is not from Rolling Rhino Remix team!
+If `gpg` does not say "Good signature" then that means this is not from Rolling Rhino Remix team!
 
 ***
 ## Verifying: sha256
