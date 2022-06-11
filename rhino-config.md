@@ -38,7 +38,7 @@ rhino-config has its own sub-command to switch to alternate Linux Kernels. The c
 
 The flags for switching the Linux kernel is `liqourix` and `xanmod`
 
-Alternate Linux kernels are installed from different source repositories. The important thing to note is that this alternate kernels do not apply any of the patches received from Ubuntu, and so can potentially be more insecure as a result of this. Furthermore, using an alternate kernel could potentially rise some issues related to the kernel that you are using. Alternate Linux kernels are not shim signed and do not support secure boot as a result, [you can read more here](https://github.com/rollingrhinoremix/docs/wiki/Boot-error---mainline-kernel).
+Alternate Linux kernels are installed from different source repositories. The important thing to note is that this alternate kernels do not apply any of the patches received from Ubuntu, and so can potentially be more insecure as a result of this. Furthermore, using an alternate kernel could potentially rise some issues related to the kernel that you are using. Alternate Linux kernels are not shim signed and do not support secure boot as a result, [you can read more here](https://github.com/rollingrhinoremix/docs/wiki/Boot-errors).
 
 • Purging Snapd
 
