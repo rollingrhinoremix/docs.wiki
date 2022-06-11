@@ -18,6 +18,10 @@ The official documentation for the tools included in Rolling Rhino Remix. Most o
 * [rhino-deinst](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst)
 * [Pacstall](https://github.com/rollingrhinoremix/docs/wiki/pacstall)
 
+**Known issues:**
+Any known issues that will affect the experience of Rolling Rhino Remix for the user will be documented here, with a guide on how to correct them.
+* [Secure Boot Error](https://github.com/rollingrhinoremix/docs/wiki/Boot-errors)
+
 ## Development
 The official documentation and portal for the development of Rolling Rhino Remix. It is recommended if you are contributing to Rolling Rhino Remix to join our Discord Server or Matrix Space: https://rollingrhino.org/contact
 * [How we generate our disk images](https://github.com/rollingrhinoremix/RRR-builder) - (Links to a repository within the organization)
