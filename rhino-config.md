@@ -14,23 +14,27 @@ This is the recommended way to use rhino-config if you’ve never used it before
 
 If you are experienced with rhino-config and want to skip the interactive mode, then you can run `rhino-config <command> <option>` to enable or disable an option.
 
-For example if you need to disable the mainline kernel for example you can run:
+For example if you need to disable Pacstall, for example you can run:
 
-`rhino-config disable --mainline` or `rhino-config disable -m`
+`rhino-config disable --pacstall` or `rhino-config disable -p`
 
 Similarly you can enable pacstall:
 
 `rhino-config enable --pacstall` or `rhino-config enable -p`
 
-You can combine these flags too, if you want to enable both pacstall and the mainline kernel:
+You can combine these flags too, if you want to enable both pacstall and snapdpurge:
 
-`rhino-config enable --pacstall --mainline` or `rhino-config enable -p -m`
+`rhino-config enable --pacstall --snapdpurge` or `rhino-config enable -p -s`
+
+You are also able to switch to using alternate Linux kernels, however rhino-config has it's own sub-command for kernel switching. Rather than using `rhino-config enable/disable`, you will be required to utilize `rhino-config switch-kernel [kernel]` instead.
 
 ## Options
 
 These are the options that rhino-config lets you toggle.
 
 • Switching Linux kernels
+
+rhino-config has its own sub-command to switch to alternate Linux Kernels. The command usage is `rhino-config switch-kernel [kernel]`
 
 The flags for switching the Linux kernel is `liqourix` and `xanmod`
 
