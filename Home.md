@@ -17,6 +17,7 @@ The official documentation for the tools included in Rolling Rhino Remix. Most o
 * [rhino-config](https://github.com/rollingrhinoremix/docs/wiki/rhino-config)
 * [rhino-deinst](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst)
 * [Pacstall](https://github.com/rollingrhinoremix/docs/wiki/pacstall)
+* [Nala](https://github.com/rollingrhinoremix/docs/wiki/nala)
 
 **Known issues:**
 Any known issues that will affect the experience of Rolling Rhino Remix for the user will be documented here, with a guide on how to correct them.
