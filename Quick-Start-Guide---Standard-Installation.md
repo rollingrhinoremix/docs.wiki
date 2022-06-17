@@ -23,3 +23,5 @@ This command will be the command that you will use to update your system. It wil
 Once you have done this you are able to utilize your system! It is recommended that you run rhino-update at least once per week so that you will not miss any crucial updates. Rolling Rhino Remix is able to be used just like any other Ubuntu system, the only difference is that you will need to use rhino-update to update. The installation and removal of applications does not change and is not supported by rhino, you will need to use APT or Snaps instead.
 
 If you wish to configure your updates using our `rhino-config` command, please refer to our rhino-config Wiki page.
+
+- It is no longer recommended to install applications via apt, but rather Nala. A libapt-pkg front-end which speeds up downloads and makes the output more human readable. To learn how to utilise Nala please read our documentation [here](https://github.com/rollingrhinoremix/docs/wiki/nala).
