@@ -37,3 +37,5 @@ Once you have done this you are able to utilize your system! It is recommended t
 If you wish to configure your updates using our `rhino-config` command, please refer to our [rhino-config Wiki page](https://github.com/rollingrhinoremix/docs/wiki/rhino-config).
 
 * If you wish to install a Desktop Environment or a Window Manger, please read the [rhino-deinst documentation](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst).
+
+- It is no longer recommended to install applications via apt, but rather Nala. A libapt-pkg front-end which speeds up downloads and makes the output more human readable. To learn how to utilise Nala please read our documentation [here](https://github.com/rollingrhinoremix/docs/wiki/nala).
