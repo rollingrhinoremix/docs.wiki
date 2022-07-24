@@ -34,9 +34,32 @@ These are the options that rhino-config lets you toggle.
 
 • Switching Linux kernels
 
-rhino-config has its own sub-command to switch to alternate Linux Kernels. The command usage is `rhino-config switch-kernel [kernel]`
+rhino-config has its own sub-command to switch to alternate Linux Kernels. The command usages are:
 
-The flags for switching the Linux kernel is `liqourix` and `xanmod`
+To enable a kernel:
+
+```
+rhino-config switch-kernel enable [kernel] <variant>
+```
+
+To disable a kernel:
+
+```
+rhino-config switch-kernel disable [kernel] <variant>
+```
+
+The arguments for switching the Linux kernel is `libre`, `liqourix` and `xanmod`.
+
+The `xanmod` argument supports optional flags to enable or disable specific variants of the XanMod kernel.
+
+```
+    -e, --edge             Mainline variant
+    -l, --lts              Long-Term-Support variant
+    -r, --realtime         Realtime variant
+        --realtime-edge    Realtime variant of the edge kernel (in development)
+    -s, --stable           Stable variant
+        --tasktype         Uses the Task Type CPU scheduler (in development)
+```
 
 Alternate Linux kernels are installed from different source repositories. The important thing to note is that this alternate kernels do not apply any of the patches received from Ubuntu, and so can potentially be more insecure as a result of this. Furthermore, using an alternate kernel could potentially rise some issues related to the kernel that you are using. Alternate Linux kernels are not shim signed and do not support secure boot as a result, [you can read more here](https://github.com/rollingrhinoremix/docs/wiki/Boot-errors).
 
