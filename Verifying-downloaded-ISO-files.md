@@ -4,8 +4,8 @@ This guide assumes the ISO and the other files are in same directory and that yo
 
 * `gpg` is required to check. This can be installed with `sudo apt install gpg` on RRR or any Debian based distrobutions.
 
-Download the Rolling Rhino Remix team key with `wget -q "https://rollingrhino.org/rolling-rhino-team.gpg"`,
-then import/add it to gpg with `gpg --import ./rolling-rhino-team.gpg`.
+Download the Rolling Rhino Remix team key with `wget -q "https://rollingrhino.org/public.pgp"`,
+then import/add it to gpg with `gpg --import ./public.pgp`.
 after use `gpg --verify ./*.sig` for example:
 
 
