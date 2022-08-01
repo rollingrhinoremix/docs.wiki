@@ -12,12 +12,14 @@ The official documentation for the Rolling Rhino Remix distribution, including h
 
 **Tools used in Rolling Rhino Remix:**
 The official documentation for the tools included in Rolling Rhino Remix. Most of the tools provided were created by the Rolling Rhino Remix team specifically for the distribution.
-* [rhino-init](https://github.com/rollingrhinoremix/docs/wiki/rhino-init)
 * [rhino-update](https://github.com/rollingrhinoremix/docs/wiki/rhino-update)
 * [rhino-config](https://github.com/rollingrhinoremix/docs/wiki/rhino-config)
 * [rhino-deinst](https://github.com/rollingrhinoremix/docs/wiki/rhino-deinst)
 * [Pacstall](https://github.com/rollingrhinoremix/docs/wiki/pacstall)
 * [Nala](https://github.com/rollingrhinoremix/docs/wiki/nala)
+
+**Deprecated tools:**
+* [rhino-init](https://github.com/rollingrhinoremix/docs/wiki/rhino-init) - Deprecated since 2022.08.01, still required for versions released before August 1st 2022.
 
 **Known issues:**
 Any known issues that will affect the experience of Rolling Rhino Remix for the user will be documented here, with a guide on how to correct them.
